@@ -1,7 +1,7 @@
 {
   "name": "genvr-skills",
   "version": "1.0.0",
-  "description": "Generate high-quality images and videos using the GenVR API Platform.",
+  "description": "Make videos, images, 3D, audio, lipsyncs and run 500+ AI models using the GenVR API Platform.",
   "author": "GenVR Research",
   "repository": "https://github.com/genvrresearch/genvr-skills",
   "entry": "SKILL.md",

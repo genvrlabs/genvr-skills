@@ -1,6 +1,6 @@
 ---
 name: genvr-skills
-description: "Generate images, videos, and process media using the GenVR API. Standalone Node.js CLI."
+description: "Make videos, images, 3D, audio, lipsyncs and run 500+ AI models using the GenVR API Platform."
 license: MIT
 metadata:
   openclaw:

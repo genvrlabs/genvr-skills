@@ -1,6 +1,6 @@
 # GenVR Skills CLI (Pure Node.js)
 
-A standalone, portable CLI toolkit for the GenVR API, optimized for use in the Claude CLI and other agentic environments.
+Make videos, images, 3D, audio, lipsyncs and run 500+ AI models using the GenVR API Platform.
 
 ## Features
 - **Zero Python Dependency**: Works in any environment with Node.js 18+.
